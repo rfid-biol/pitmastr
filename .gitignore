@@ -1,0 +1,11 @@
+# Rstudio files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# MacOS files
+.DS_Store
+
+# Picture files
+*.png

@@ -1,0 +1,33 @@
+Package: pitmastr
+Type: Package
+Title: Pipeline to wrangle PIT tag data
+Version: 0.1.0
+Authors@R: 
+  c(person("Anon", "Auth 1", email = 'incogbiol@gmail.com', role = c("aut","cre")),
+  person("Anon", "Auth 2", role = "aut"),
+  person("Anon", "Auth 3", role = "aut"))
+Maintainer: Anon Auth 1 <incogbiol@gmail.com>
+Description: Provides a suite of user-friendly functions to assemble, manipulate, and 
+    format datasets associated with RFID/PIT tag systems.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+  chron,
+  stringr,
+  lubridate,
+  readxl,
+  tidyr,
+  ggplot2,
+  purrr,
+  reshape2,
+  rlang,
+  tidyselect
+Depends: 
+  dplyr,
+  R (>= 4.3.0)
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
